@@ -312,7 +312,8 @@ test('pages keep the canonical host, drop the old claims, and publish real notic
   assert.equal(withoutScripts.includes('adsbygoogle'), false);
   assert.equal(withoutScripts.includes('googletagmanager.com'), false);
 
-  assert.match(privacy, /Last updated 2026-11-10/);
+  assert.match(privacy, /Last updated 2026-12-16/);
+  assert.equal(privacy.includes('Last updated 2026-11-10'), false);
   assert.match(privacy, /G-X0RVS4D5VV/);
   assert.match(privacy, /Vercel/);
   assert.match(privacy, /fonts\.googleapis\.com/);
@@ -359,6 +360,12 @@ test('pages keep the canonical host, drop the old claims, and publish real notic
   assert.match(sitemap, /https:\/\/audiobookspeedcalculator\.net\/privacy/);
   assert.match(sitemap, /https:\/\/audiobookspeedcalculator\.net\/about/);
   assert.match(sitemap, /https:\/\/audiobookspeedcalculator\.net\/contact/);
+  assert.match(sitemap, /https:\/\/audiobookspeedcalculator\.net\/1-25x-speed-of-1-hour/);
+  assert.match(sitemap, /https:\/\/audiobookspeedcalculator\.net\/7-hours-in-1-5x-speed/);
+  assert.match(sitemap, /https:\/\/audiobookspeedcalculator\.net\/playback-speed-guide/);
+  assert.match(sitemap, /https:\/\/audiobookspeedcalculator\.net\/audiobook-listening-plan/);
+  assert.match(sitemap, /https:\/\/audiobookspeedcalculator\.net\/speed-and-comprehension/);
+  assert.match(sitemap, /https:\/\/audiobookspeedcalculator\.net\/terms/);
   const prep = read('docs/before-adsense.md');
   const readme = read('README.md');
   assert.match(prep, /认证 CMP 不只有 Google 自家一种/);
