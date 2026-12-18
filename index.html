@@ -20,7 +20,6 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script src="/theme.js"></script>
@@ -32,7 +31,7 @@
 <!-- Brand Logo -->
 <a class="flex items-center gap-2.5 text-headline-sm font-headline-sm font-bold text-primary dark:text-primary-fixed active:scale-[0.98] transition-transform duration-100" href="#calculator">
 <span class="w-9 h-9 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-sm">
-<span class="material-symbols-outlined" data-icon="headphones">headphones</span>
+<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
 </span>
 <span class="tracking-tight">AudioSpeed</span>
 </a>
@@ -80,14 +79,14 @@
 <!-- Hero Section -->
 <section class="pt-12 pb-8 px-6 text-center max-w-4xl mx-auto">
 <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-semibold mb-5 shadow-sm">
-<span class="material-symbols-outlined text-[16px]" data-icon="bolt">bolt</span>
+<svg class="ui-icon ui-icon-16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
 <span>Instant &amp; Free Audiobook Calculator</span>
 </div>
 <h1 class="text-display font-display text-on-surface tracking-tight mb-4 text-center">
         Audiobook Speed Calculator
       </h1>
 <p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mx-auto">
-        Calculate your actual listening time and see exactly how many hours you save at faster playback speeds.
+        This audiobook speed calculator turns a listed length and an audiobook playback speed into listening time and hours saved. It is a speed calculator for audiobooks: type whole hours and minutes, set a multiplier, and read both clocks.
       </p>
 </section>
 <!-- Core Interactive Calculator Canvas (840px ergonomic container) -->
@@ -97,7 +96,7 @@
 <div class="mb-8">
 <div class="flex items-center justify-between mb-3">
 <label class="text-headline-sm font-headline-sm text-on-surface flex items-center gap-2">
-<span class="material-symbols-outlined text-primary" data-icon="timer">timer</span>
+<svg class="ui-icon text-primary" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>
               Original Book Duration
             </label>
 <span class="text-label-sm font-label-sm text-on-surface-variant">Check length in Audible/Spotify</span>
@@ -111,10 +110,10 @@
 </div>
 <div class="flex items-center gap-1">
 <button class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-container shadow-xs active:scale-95 transition-all" onclick="adjustValue('input-hours', -1)" type="button">
-<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+<svg class="ui-icon ui-icon-14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg>
 </button>
 <button class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-container shadow-xs active:scale-95 transition-all" onclick="adjustValue('input-hours', 1)" type="button">
-<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+<svg class="ui-icon ui-icon-14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
 </button>
 </div>
 </div>
@@ -126,10 +125,10 @@
 </div>
 <div class="flex items-center gap-1">
 <button class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-container shadow-xs active:scale-95 transition-all" onclick="adjustValue('input-minutes', -5)" type="button">
-<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+<svg class="ui-icon ui-icon-14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg>
 </button>
 <button class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-container shadow-xs active:scale-95 transition-all" onclick="adjustValue('input-minutes', 5)" type="button">
-<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+<svg class="ui-icon ui-icon-14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
 </button>
 </div>
 </div>
@@ -150,7 +149,7 @@
 <div class="mb-8 pt-6 border-t border-outline-variant/30" id="presets">
 <div class="flex items-center justify-between mb-4">
 <label class="text-headline-sm font-headline-sm text-on-surface flex items-center gap-2" for="speed-slider">
-<span aria-hidden="true" class="material-symbols-outlined text-primary" data-icon="speed">speed</span>
+<svg class="ui-icon text-primary" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19a9 9 0 1 1 15 0"/><path d="M12 13l4-4"/><path d="M12 13h.01"/></svg>
               Playback Speed
             </label>
 <span class="px-3 py-1 bg-primary text-on-primary rounded-full font-label-lg text-label-lg font-bold" id="speed-display-badge">1.50x</span>
@@ -183,7 +182,7 @@
 <div>
 <div class="flex items-center justify-between mb-1">
 <span class="text-label-md font-label-md text-on-surface-variant font-semibold">NEW LISTENING TIME</span>
-<span class="material-symbols-outlined text-primary" data-icon="headphones">headphones</span>
+<svg class="ui-icon text-primary" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
 </div>
 <div class="text-metric-display font-metric-display text-on-surface my-2" id="new-duration-display">
                 8h 20m
@@ -206,7 +205,7 @@
 <div class="flex items-center justify-between mb-1">
 <span class="text-label-md font-label-md text-on-surface-variant font-semibold">TIME SAVED</span>
 <span class="px-2.5 py-0.5 rounded-full bg-surface-container text-tertiary font-label-sm text-label-sm font-bold flex items-center gap-1">
-<span class="material-symbols-outlined text-[14px]" data-icon="trending_up">trending_up</span>
+<svg class="ui-icon ui-icon-14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
 <span id="pct-saved-badge" title="Listening time is 33% shorter than the original. Playback at 1.50x is 50% faster than 1.00x.">33% less time</span>
 </span>
 </div>
@@ -215,7 +214,7 @@
               </div>
 </div>
 <div class="pt-3 border-t border-outline-variant/20 flex items-center gap-2 text-label-md font-label-md text-on-surface-variant" id="days-line">
-<span class="material-symbols-outlined text-tertiary text-[18px]" data-icon="event">event</span>
+<svg class="ui-icon ui-icon-18 text-tertiary" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
 <span><span class="font-semibold text-on-surface" id="days-equivalent">About 4.2 days</span> if you listen 2 hours a day</span>
 </div>
 </div>
@@ -223,7 +222,7 @@
 <!-- Quick Comparison Breakdown Chips -->
 <div class="pt-5 border-t border-outline-variant/30">
 <div class="text-label-sm font-label-sm text-on-surface-variant font-semibold mb-3 flex items-center gap-1.5">
-<span class="material-symbols-outlined text-[16px]" data-icon="compare_arrows">compare_arrows</span>
+<svg class="ui-icon ui-icon-16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7H3m0 0 4-4M3 7l4 4M16 17h5m0 0-4-4m4 4-4 4"/></svg>
             SPEED COMPARISON FOR THIS BOOK
           </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center">
@@ -250,15 +249,15 @@
 <!-- How It Works Section (3 steps) -->
 <section class="py-16 px-6 max-w-7xl mx-auto" id="how-it-works">
 <div class="text-center max-w-3xl mx-auto mb-12">
-<h2 class="text-headline-lg font-headline-lg text-on-surface mb-2">How It Works</h2>
-<p class="text-body-md font-body-md text-on-surface-variant">Listening time is the original length divided by playback speed. Time saved is the original length minus that result. A 10-hour book at 1.5x takes 6h 40m and saves 3h 20m, which is about 33% less listening time. Playback at 1.5x is 50% faster than 1.0x. Displayed times are rounded to the nearest minute.</p>
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-2">How the audiobook speed calculator works</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">An audiobook speed calculator only divides the length you type. Listening time is the original length divided by playback speed. Time saved is the original length minus that result. A 10-hour book at 1.5x takes 6h 40m and saves 3h 20m, which is about 33% less listening time. Playback at 1.5x is 50% faster than 1.0x. Displayed times are rounded to the nearest minute.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
 <!-- Step 1 -->
 <div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/30 flex flex-col justify-between shadow-xs">
 <div>
 <div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-5">
-<span class="material-symbols-outlined" data-icon="hourglass_top">hourglass_top</span>
+<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12"/><path d="M7 3c0 4.5 5 5.5 5 9s-5 4.5-5 9M17 3c0 4.5-5 5.5-5 9s5 4.5 5 9"/></svg>
 </div>
 <div class="text-label-sm font-label-sm text-primary font-bold mb-1">STEP 1</div>
 <h3 class="text-headline-sm font-headline-sm text-on-surface mb-2">Enter Length</h3>
@@ -267,7 +266,7 @@
             </p>
 </div>
 <div class="mt-6 pt-4 border-t border-outline-variant/20 text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px] text-tertiary" data-icon="check">check</span>
+<svg class="ui-icon ui-icon-16 text-tertiary" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 9.5 17 19 7"/></svg>
             Uses the length you type, not an audio file
           </div>
 </div>
@@ -275,7 +274,7 @@
 <div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/30 flex flex-col justify-between shadow-xs">
 <div>
 <div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-5">
-<span class="material-symbols-outlined" data-icon="tune">tune</span>
+<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/><path d="M8 4v4M15 10v4M10 16v4"/></svg>
 </div>
 <div class="text-label-sm font-label-sm text-primary font-bold mb-1">STEP 2</div>
 <h3 class="text-headline-sm font-headline-sm text-on-surface mb-2">Pick Playback Speed</h3>
@@ -284,7 +283,7 @@
             </p>
 </div>
 <div class="mt-6 pt-4 border-t border-outline-variant/20 text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px] text-tertiary" data-icon="check">check</span>
+<svg class="ui-icon ui-icon-16 text-tertiary" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 9.5 17 19 7"/></svg>
             Fine-grained 0.05x precision
           </div>
 </div>
@@ -292,7 +291,7 @@
 <div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/30 flex flex-col justify-between shadow-xs">
 <div>
 <div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-5">
-<span class="material-symbols-outlined" data-icon="rocket_launch">rocket_launch</span>
+<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15s-3-2.2-3-6.2C9 5.2 12 3 12 3s3 2.2 3 5.8c0 4-3 6.2-3 6.2z"/><path d="M9.5 10.5 5 11l1.2 2.2L9.5 12"/><path d="M14.5 10.5 19 11l-1.2 2.2L14.5 12"/><path d="M10 16.5 8 21l4-2 4 2-2-4.5"/></svg>
 </div>
 <div class="text-label-sm font-label-sm text-primary font-bold mb-1">STEP 3</div>
 <h3 class="text-headline-sm font-headline-sm text-on-surface mb-2">See Your Savings</h3>
@@ -301,13 +300,13 @@
             </p>
 </div>
 <div class="mt-6 pt-4 border-t border-outline-variant/20 text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px] text-tertiary" data-icon="check">check</span>
+<svg class="ui-icon ui-icon-16 text-tertiary" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 9.5 17 19 7"/></svg>
             Live real-time calculations
           </div>
 </div>
 </div>
 <div class="max-w-3xl mx-auto mt-12">
-<h3 class="text-headline-sm font-headline-sm text-on-surface mb-3">Worked examples</h3>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-3">Worked examples from this audiobook speed calculator</h3>
 <div class="space-y-4 text-body-md font-body-md text-on-surface-variant">
 <p>The 10-hour example above comes out even. These show the rounding the labels actually use.</p>
 <ul class="list-disc list-inside space-y-3">
@@ -326,6 +325,7 @@
 <div>
 <div class="text-label-sm font-label-sm text-primary font-bold uppercase tracking-wider mb-1">REFERENCE GUIDE</div>
 <h2 class="text-headline-md font-headline-md text-on-surface">Audiobook Speed Cheat-Sheet</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Use the audiobook speed calculator above when the length in front of you is not one of these rows.</p>
 </div>
 <span class="text-body-sm font-body-sm text-on-surface-variant">Standard audio lengths compared at common speeds</span>
 </div>
@@ -380,14 +380,14 @@
 <section class="py-16 px-6 max-w-4xl mx-auto" id="faq">
 <div class="text-center mb-10">
 <h2 class="text-headline-lg font-headline-lg text-on-surface mb-2">Frequently Asked Questions</h2>
-<p class="text-body-md font-body-md text-on-surface-variant">Short answers about playback speed, this calculator, and common audiobook apps.</p>
+<p class="text-body-md font-body-md text-on-surface-variant">Short answers about audiobook playback speed, the audiobook speed calculator, and the apps people actually open.</p>
 </div>
 <div class="space-y-4">
 <!-- FAQ 1 -->
 <details class="group bg-surface-container-lowest rounded-lg border border-outline-variant/30 p-5 open:shadow-xs transition-all">
 <summary class="flex justify-between items-center cursor-pointer list-none text-headline-sm font-headline-sm text-on-surface font-semibold">
 <span>Does changing speed distort the narrator's pitch?</span>
-<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+<svg class="ui-icon text-on-surface-variant group-open:rotate-180 transition-transform" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
 </summary>
 <div class="mt-3 text-body-md font-body-md text-on-surface-variant pt-2 border-t border-outline-variant/20">
             This page does not play audio and does not measure pitch. Changing the speed here only changes the time estimate. Whether the narrator's pitch stays the same depends on the app, and this page does not claim that Audible, Spotify, Apple Books, Libby, or Storytel keep it the same.
@@ -397,7 +397,7 @@
 <details class="group bg-surface-container-lowest rounded-lg border border-outline-variant/30 p-5 open:shadow-xs transition-all">
 <summary class="flex justify-between items-center cursor-pointer list-none text-headline-sm font-headline-sm text-on-surface font-semibold">
 <span>How do I pick a speed I can follow?</span>
-<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+<svg class="ui-icon text-on-surface-variant group-open:rotate-180 transition-transform" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
 </summary>
 <div class="mt-3 text-body-md font-body-md text-on-surface-variant pt-2 border-t border-outline-variant/20">
             It depends on the narrator, the book, and how you listen. This page only estimates time. It does not measure comprehension, and a faster speed does not guarantee that you will retain the book. Try one chapter at a speed you can follow, then move up or down. If a passage is unclear, slow that part down.
@@ -406,8 +406,8 @@
 <!-- FAQ 3 -->
 <details class="group bg-surface-container-lowest rounded-lg border border-outline-variant/30 p-5 open:shadow-xs transition-all">
 <summary class="flex justify-between items-center cursor-pointer list-none text-headline-sm font-headline-sm text-on-surface font-semibold">
-<span>Is this calculator free or does it require an account?</span>
-<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+<span>Is the audiobook speed calculator free, and does it need an account?</span>
+<svg class="ui-icon text-on-surface-variant group-open:rotate-180 transition-transform" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
 </summary>
 <div class="mt-3 text-body-md font-body-md text-on-surface-variant pt-2 border-t border-outline-variant/20">
             AudioSpeed is 100% free with no paywall, no credit card, and zero registration required. Bookmark this page whenever you need quick book pacing or listening calculations.
@@ -417,7 +417,7 @@
 <details class="group bg-surface-container-lowest rounded-lg border border-outline-variant/30 p-5 open:shadow-xs transition-all">
 <summary class="flex justify-between items-center cursor-pointer list-none text-headline-sm font-headline-sm text-on-surface font-semibold">
 <span>What playback speeds do these apps document?</span>
-<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+<svg class="ui-icon text-on-surface-variant group-open:rotate-180 transition-transform" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
 </summary>
 <div class="mt-3 text-body-md font-body-md text-on-surface-variant pt-2 border-t border-outline-variant/20">
             <p>Each note below follows that provider's own help page, and only for the player the page names. This calculator's control is separate: 1.00x to 3.00x in steps of 0.05.</p>
@@ -439,7 +439,7 @@
 <!-- Brand & Copyright -->
 <div class="flex flex-col items-center md:items-start gap-1">
 <div class="flex items-center gap-2 text-headline-sm font-headline-sm font-bold text-primary dark:text-primary-fixed">
-<span class="material-symbols-outlined text-primary text-[20px]" data-icon="headphones">headphones</span>
+<svg class="ui-icon ui-icon-20 text-primary" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
 <span>AudioSpeed</span>
 </div>
 <p class="text-body-sm font-body-sm text-on-surface-variant dark:text-inverse-on-surface/80">
@@ -458,11 +458,11 @@
 <a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/privacy">Privacy</a>
 <a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/about">About</a>
 <a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/contact">Contact</a>
-<a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/1-25x-speed-of-1-hour">1 Hour at 1.25x</a>
-<a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/7-hours-in-1-5x-speed">7 Hours at 1.5x</a>
-<a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/playback-speed-guide">Playback Speed Guide</a>
-<a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/audiobook-listening-plan">Listening Plan</a>
-<a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/speed-and-comprehension">Speed and Comprehension</a>
+<a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/1-25x-speed-of-1-hour">1 hour at 1.25x speed</a>
+<a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/7-hours-in-1-5x-speed">7 hours at 1.5x speed</a>
+<a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/playback-speed-guide">audiobook playback speed</a>
+<a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/audiobook-listening-plan">audiobook listening plan</a>
+<a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/speed-and-comprehension">playback speed and comprehension</a>
 <a class="text-on-surface font-semibold hover:text-primary transition-colors duration-150" href="/terms">Terms</a>
 </div>
 </div>
