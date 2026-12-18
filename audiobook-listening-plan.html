@@ -4,14 +4,13 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Audiobook Listening Plan — 30, 60, or 120 Minutes a Day</title>
-<meta name="description" content="Plan 12 hour 30 minute, 24 hour, and 45 hour audiobooks from a daily 30, 60, or 120 minutes. Days include the leftover minutes on the last day."/>
+<meta name="description" content="An audiobook listening plan for 12 hour 30 minute, 24 hour, and 45 hour books from a daily 30, 60, or 120 minutes. The last day keeps its leftover minutes."/>
 <meta name="robots" content="index,follow"/>
 <link rel="canonical" href="https://audiobookspeedcalculator.net/audiobook-listening-plan"/>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script src="/theme.js"></script>
@@ -21,7 +20,7 @@
 <div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-16 w-full">
 <a class="flex items-center gap-2.5 text-headline-sm font-headline-sm font-bold text-primary" href="/">
 <span class="w-9 h-9 rounded-full bg-primary flex items-center justify-center text-on-primary">
-<span class="material-symbols-outlined">headphones</span>
+<svg class="ui-icon ui-icon-20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
 </span>
 <span class="tracking-tight">AudioSpeed</span>
 </a>
@@ -51,167 +50,188 @@
 </div>
 </div>
 </div>
-<main class="flex-grow px-6 py-12">
-<article class="max-w-3xl mx-auto space-y-6">
-<p class="text-label-sm font-label-sm text-primary font-semibold">Start from the slot, not the book</p>
-<h1 class="text-headline-lg font-headline-lg text-on-surface">A listening plan from 30, 60, or 120 minutes a day</h1>
-<p class="text-body-md font-body-md text-on-surface-variant">The calculator starts with a book and returns a listening time. A plan often starts at the other end: you already know the slot you will keep. This page uses three slots, 30 minutes, 60 minutes, and 120 minutes, and three books that show up as presets on the homepage: 12 hours 30 minutes, 24 hours, and 45 hours. The result is a count of listening days, plus the leftover minutes on the last day when the division is not even.</p>
-<p class="text-body-md font-body-md text-on-surface-variant">Listening time is still the original length divided by the speed. A day count is that listening time divided by the daily slot. At 1.00x, a 12 hour 30 minute book is 750 minutes. At 30 minutes a day that is 25 days exactly. At 60 minutes a day it is 12 days plus a 30-minute last day. At 120 minutes a day it is 6 days plus a 30-minute last day. Speed shortens the listening time before that division. It does not change the rule. Missed days, which are discussed after the three cases, stretch the calendar without changing the listening-day count.</p>
-<p class="text-body-md font-body-md text-on-surface-variant">The homepage’s day line always divides by 2 hours and rounds to a tenth of a day. It is not a finish date. Where that tenth matches a remainder below, the case says so.</p>
+<main class="flex-grow px-6 py-14">
+<article class="max-w-3xl mx-auto">
+<p class="text-body-sm font-body-sm italic text-on-surface-variant">Start from the slot you will keep. The book comes second.</p>
+<h1 class="text-headline-lg font-headline-lg text-on-surface mt-3">An audiobook listening plan from 30 minutes, 60 minutes, or 120 minutes</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mt-4">An audiobook listening plan often starts at the opposite end from the calculator. The calculator starts with a book and returns a shorter clock. A plan starts with the slot you already know you will keep. This page uses three slots — 30 minutes, 60 minutes, and 120 minutes — and three books that show up as presets on the homepage: 12 hours 30 minutes, 24 hours, and 45 hours. The result is a count of sittings, plus the leftover minutes on the last sitting when the division is not even.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">Division still comes first: original length divided by the multiplier. A sitting count is that clock divided by the daily slot. At 1.00x, a 12 hour 30 minute book is 750 minutes. At a 30m block that is 25 sittings exactly. At 60m each day it is 12 full sittings and one extra half-hour sitting. At 120m each day it is 6 full sittings and that same extra half hour. Speed shortens the clock before that division. It does not change the rule. Missed calendar dates, discussed after the three cases, stretch the calendar without changing the sitting count.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">The homepage’s day line always divides by 2 hours and rounds to a tenth of a day. It is not a finish date, and it is not this audiobook listening plan. Where that tenth matches a remainder below, the case says so.</p>
 
-<h2 class="text-headline-sm font-headline-sm text-on-surface">Case 1: 12 hours 30 minutes</h2>
-<p class="text-body-md font-body-md text-on-surface-variant">Twelve hours 30 minutes is 750 minutes. It is the “novel” preset on the calculator. At 1.25x the listening time is exactly 10 hours, or 600 minutes, because 750 ÷ 1.25 = 600. That is a friendly speed for a plan: the three daily slots all divide 600 with nothing left over. Thirty minutes a day is 20 days. An hour a day is 10 days. Two hours a day is 5 days.</p>
-<p class="text-body-md font-body-md text-on-surface-variant">At 1.00x the same book is less tidy once the slot is longer than 30 minutes. Twenty-five days at 30 minutes uses the whole 750. An hour a day finishes in 12 full days and one extra 30-minute sitting. Two hours a day finishes in 6 full days and that same extra 30 minutes. At 1.50x the listening time is 8 hours 20 minutes, 500 minutes. Every slot leaves 20 minutes: 16 days plus 20 minutes at 30 minutes a day, 8 days plus 20 minutes at an hour a day, and 4 days plus 20 minutes at two hours a day. The homepage day line, which assumes 2 hours a day, rounds 500 ÷ 120 = 4.166… to about 4.2 days. “4 days plus 20 minutes” is that same 4.166… days written as a remainder.</p>
-<p class="text-body-md font-body-md text-on-surface-variant">At 2.00x the listening time is 6 hours 15 minutes, 375 minutes. The leftover is 15 minutes on every row: 12 days plus 15 minutes, 6 days plus 15 minutes, or 3 days plus 15 minutes. The 15 minutes are easy to drop off a plan and then meet again on the last evening.</p>
-<div class="overflow-x-auto">
+<section class="mt-12">
+<p class="text-label-sm font-label-sm text-primary font-bold">Case 1</p>
+<h2 class="text-headline-md font-headline-md text-on-surface mt-1">12h 30m, the novel preset</h2>
+<blockquote class="mt-4 border-l-4 border-primary pl-4 text-body-lg font-body-lg text-on-surface">At 1.25x this book is exactly 10 hours. The three slots all divide that clock with nothing left over.</blockquote>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">Twelve hours 30 minutes is 750 minutes. It is the “novel” preset on the calculator. At 1.25x the result is exactly 10 hours, or 600 minutes, because 750 ÷ 1.25 = 600. A 30m block is 20 sittings. 60m each day is 10 sittings. 120m each day is 5 sittings.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">At 1.00x the same book is less tidy once the slot is longer than 30m. Twenty-five sittings at 30m use the whole 750. 60m each day finishes in 12 full sittings and one extra half-hour sitting. 120m each day finishes in 6 full sittings and that same extra half hour. At 1.50x the result is 8 hours 20 minutes, 500 minutes. Every slot leaves 20 minutes: 16 sittings and 20 minutes at 30m, 8 sittings and 20 minutes at 60m, and 4 sittings and 20 minutes at 120m. The homepage day line, which assumes 2 hours a day, rounds 500 ÷ 120 = 4.166… to about 4.2 days. “4 sittings and 20 minutes” is that same 4.166… written as a remainder.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">At 2.00x the result is 6 hours 15 minutes, 375 minutes. The leftover is 15 minutes on every row: 12 sittings and 15 minutes, 6 sittings and 15 minutes, or 3 sittings and 15 minutes. Those 15 minutes are easy to drop off a plan and then meet again on the last evening.</p>
+<div class="overflow-x-auto mt-4">
 <table class="w-full text-left border-collapse text-body-sm font-body-sm">
-<caption class="text-left text-label-sm font-label-sm text-on-surface-variant pb-3">12 hours 30 minutes. Each cell is full listening days, then leftover minutes of the daily slot.</caption>
+<caption class="text-left text-label-sm font-label-sm text-on-surface-variant pb-3">12h 30m. Each cell is full sittings, then leftover minutes of the slot.</caption>
 <thead>
 <tr class="border-b border-outline-variant/40">
 <th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">Speed</th>
-<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">Listening time</th>
-<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">30 min/day</th>
-<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">60 min/day</th>
-<th class="py-3 text-label-md font-label-md text-on-surface-variant" scope="col">120 min/day</th>
+<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">Result</th>
+<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">30m</th>
+<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">60m</th>
+<th class="py-3 text-label-md font-label-md text-on-surface-variant" scope="col">120m</th>
 </tr>
 </thead>
 <tbody class="divide-y divide-outline-variant/20">
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">1.00x</th>
 <td class="py-3 pr-3">12h 30m</td>
-<td class="py-3 pr-3">25 days</td>
-<td class="py-3 pr-3">12 days + 30 min</td>
-<td class="py-3">6 days + 30 min</td>
+<td class="py-3 pr-3">25 sittings</td>
+<td class="py-3 pr-3">12 sittings, then 30 min</td>
+<td class="py-3">6 sittings, then 30 min</td>
 </tr>
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">1.25x</th>
 <td class="py-3 pr-3">10h 00m</td>
-<td class="py-3 pr-3">20 days</td>
-<td class="py-3 pr-3">10 days</td>
-<td class="py-3">5 days</td>
+<td class="py-3 pr-3">20 sittings</td>
+<td class="py-3 pr-3">10 sittings</td>
+<td class="py-3">5 sittings</td>
 </tr>
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">1.50x</th>
 <td class="py-3 pr-3">8h 20m</td>
-<td class="py-3 pr-3">16 days + 20 min</td>
-<td class="py-3 pr-3">8 days + 20 min</td>
-<td class="py-3">4 days + 20 min</td>
+<td class="py-3 pr-3">16 sittings, then 20 min</td>
+<td class="py-3 pr-3">8 sittings, then 20 min</td>
+<td class="py-3">4 sittings, then 20 min</td>
 </tr>
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">2.00x</th>
 <td class="py-3 pr-3">6h 15m</td>
-<td class="py-3 pr-3">12 days + 15 min</td>
-<td class="py-3 pr-3">6 days + 15 min</td>
-<td class="py-3">3 days + 15 min</td>
+<td class="py-3 pr-3">12 sittings, then 15 min</td>
+<td class="py-3 pr-3">6 sittings, then 15 min</td>
+<td class="py-3">3 sittings, then 15 min</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p class="text-body-md font-body-md text-on-surface-variant">The 20-day row at 1.25x and 30 minutes is twenty sittings. At five days a week that is four weeks, not three. The table counts sittings, not calendar pages.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">The 20-sitting row at 1.25x and a half hour is twenty sittings. At five days a week that is four weeks, not three. The table counts sittings, not calendar pages. Build the audiobook listening plan from sittings first, then lay those sittings on the days you actually have.</p>
+</section>
 
-<h2 class="text-headline-sm font-headline-sm text-on-surface">Case 2: 24 hours</h2>
-<p class="text-body-md font-body-md text-on-surface-variant">A 24-hour book is 1,440 minutes. At 1.00x it is a month and more at a 30-minute slot: 48 days. An hour a day is 24 days. Two hours a day is 12 days. Those three numbers are exact. Doubling the daily slot halves the day count, which is true here only because 1,440 divides by 30, 60, and 120 with no remainder.</p>
-<p class="text-body-md font-body-md text-on-surface-variant">At 1.50x the listening time is 16 hours, and the days stay exact: 32, 16, and 8. At 2.00x it is 12 hours, and the days are 24, 12, and 6. The awkward row is 1.25x. 1,440 ÷ 1.25 = 1,152 minutes, or 19 hours 12 minutes. That is 38 days plus 12 minutes at 30 minutes a day, 19 days plus 12 minutes at an hour, and 9 days plus 72 minutes at two hours. Those 72 minutes are 1 hour 12 minutes, so the last two-hour slot is only partly used. Writing “9.6 days” hides that.</p>
-<div class="overflow-x-auto">
+<section class="mt-14">
+<p class="text-label-sm font-label-sm text-primary font-bold">Case 2</p>
+<h2 class="text-headline-md font-headline-md text-on-surface mt-1">24 hours, exact until 1.25x</h2>
+<blockquote class="mt-4 border-l-4 border-tertiary pl-4 text-body-lg font-body-lg text-on-surface">1,440 minutes divides cleanly by every slot at 1.00x, 1.50x, and 2.00x. The awkward row is 1.25x.</blockquote>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">A 24-hour book is 1,440 minutes. At 1.00x it is a month and more at a 30m block: 48 sittings. 60m each day is 24 sittings. 120m each day is 12 sittings. Those three numbers are exact. Doubling the daily slot halves the sitting count, which is true here only because 1,440 divides by 30, 60, and 120 with no remainder.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">At 1.50x the result is 16 hours, and the sittings stay exact: 32, 16, and 8. At 2.00x it is 12 hours, and the sittings are 24, 12, and 6. At 1.25x, 1,440 ÷ 1.25 = 1,152 minutes, or 19 hours 12 minutes. That is 38 sittings and 12 minutes at 30m, 19 sittings and 12 minutes at 60m, and 9 sittings and 72 minutes at 120m. Those 72 minutes are 1h 12m, so the last 120m block is only partly used. Writing “9.6 days” hides that.</p>
+<div class="overflow-x-auto mt-4">
 <table class="w-full text-left border-collapse text-body-sm font-body-sm">
 <caption class="text-left text-label-sm font-label-sm text-on-surface-variant pb-3">24 hours. Leftover minutes are unused time on the final sitting, not extra book length.</caption>
 <thead>
 <tr class="border-b border-outline-variant/40">
 <th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">Speed</th>
-<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">Listening time</th>
-<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">30 min/day</th>
-<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">60 min/day</th>
-<th class="py-3 text-label-md font-label-md text-on-surface-variant" scope="col">120 min/day</th>
+<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">Result</th>
+<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">30m</th>
+<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">60m</th>
+<th class="py-3 text-label-md font-label-md text-on-surface-variant" scope="col">120m</th>
 </tr>
 </thead>
 <tbody class="divide-y divide-outline-variant/20">
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">1.00x</th>
 <td class="py-3 pr-3">24h 00m</td>
-<td class="py-3 pr-3">48 days</td>
-<td class="py-3 pr-3">24 days</td>
-<td class="py-3">12 days</td>
+<td class="py-3 pr-3">48 sittings</td>
+<td class="py-3 pr-3">24 sittings</td>
+<td class="py-3">12 sittings</td>
 </tr>
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">1.25x</th>
 <td class="py-3 pr-3">19h 12m</td>
-<td class="py-3 pr-3">38 days + 12 min</td>
-<td class="py-3 pr-3">19 days + 12 min</td>
-<td class="py-3">9 days + 72 min</td>
+<td class="py-3 pr-3">38 sittings, then 12 min</td>
+<td class="py-3 pr-3">19 sittings, then 12 min</td>
+<td class="py-3">9 sittings, then 72 min</td>
 </tr>
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">1.50x</th>
 <td class="py-3 pr-3">16h 00m</td>
-<td class="py-3 pr-3">32 days</td>
-<td class="py-3 pr-3">16 days</td>
-<td class="py-3">8 days</td>
+<td class="py-3 pr-3">32 sittings</td>
+<td class="py-3 pr-3">16 sittings</td>
+<td class="py-3">8 sittings</td>
 </tr>
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">2.00x</th>
 <td class="py-3 pr-3">12h 00m</td>
-<td class="py-3 pr-3">24 days</td>
-<td class="py-3 pr-3">12 days</td>
-<td class="py-3">6 days</td>
+<td class="py-3 pr-3">24 sittings</td>
+<td class="py-3 pr-3">12 sittings</td>
+<td class="py-3">6 sittings</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p class="text-body-md font-body-md text-on-surface-variant">Forty-eight half-hour days is more than a month of sittings. Moving that row from 1.00x to 1.50x cuts it to 32 listening days. That is a real change, and it is still not “finish this month” on a 30-minute commute if you also skip days.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">Forty-eight half-hour sittings is more than a month. Moving that row from 1.00x to 1.50x cuts it to 32 sittings. That is a real change, and it is still not “finish this month” on a half-hour commute if you also skip days. An audiobook listening plan that ignores skipped days will miss the month you wrote down.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">Put the 32 sittings on a weekday-only calendar and the shape changes again. Five sittings a week is 6 full weeks (30 sittings) and then two more, so the book ends in the seventh week, on the second weekday. Listen on Saturday as well, six sittings a week, and 32 ÷ 6 is 5 weeks with 2 sittings left in week 6. The row did not move. The calendar did. A vacation week with zero sittings inserts seven dates and leaves the 32 untouched. Write the skipped week beside the row instead of subtracting it from the 32.</p>
+</section>
 
-<h2 class="text-headline-sm font-headline-sm text-on-surface">Case 3: 45 hours</h2>
-<p class="text-body-md font-body-md text-on-surface-variant">Forty-five hours is 2,700 minutes. At 1.00x that is 90 days of 30-minute sittings, 45 days of an hour, or 22 days plus a final 60 minutes at two hours a day. Ninety listening days at five days a week is 18 weeks. On a short daily slot this book is a season of sittings, not a long weekend.</p>
-<p class="text-body-md font-body-md text-on-surface-variant">At 1.25x the listening time is 36 hours exactly, 2,160 minutes. The days are exact too: 72, 36, and 18. At 1.50x the listening time is 30 hours, and the days are 60, 30, and 15. At 2.00x the listening time is 22 hours 30 minutes, 1,350 minutes. Thirty minutes a day divides evenly into 45 days. An hour a day is 22 days plus 30 minutes. Two hours a day is 11 days plus 30 minutes. The half hour is the part that gets lost when someone writes “about 11 days” and then schedules eleven two-hour evenings.</p>
-<div class="overflow-x-auto">
+<section class="mt-14">
+<p class="text-label-sm font-label-sm text-primary font-bold">Case 3</p>
+<h2 class="text-headline-md font-headline-md text-on-surface mt-1">45 hours is a season on a short slot</h2>
+<blockquote class="mt-4 border-l-4 border-secondary pl-4 text-body-lg font-body-lg text-on-surface">Ninety half-hour sittings at five days a week is 18 weeks. The slot chooses the season more than one step of speed does.</blockquote>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">Forty-five hours is 2,700 minutes. At 1.00x that is 90 sittings of a half hour, 45 sittings of an hour, or 22 sittings and a final 60 minutes at 120m each day. On a short daily slot this book is a season of sittings, not a long weekend.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">At 1.25x the result is 36 hours exactly, 2,160 minutes. The sittings are exact too: 72, 36, and 18. At 1.50x the result is 30 hours, and the sittings are 60, 30, and 15. At 2.00x the result is 22h 30m, 1,350 minutes. A 30m block divides evenly into 45 sittings. 60m each day is 22 sittings and 30 minutes. 120m each day is 11 sittings and 30 minutes. The half hour is the part that gets lost when someone writes “about 11 days” and then schedules eleven two-hour evenings.</p>
+<div class="overflow-x-auto mt-4">
 <table class="w-full text-left border-collapse text-body-sm font-body-sm">
-<caption class="text-left text-label-sm font-label-sm text-on-surface-variant pb-3">45 hours. A “+ 30 min” or “+ 60 min” cell still needs one more sitting.</caption>
+<caption class="text-left text-label-sm font-label-sm text-on-surface-variant pb-3">45 hours. A cell with leftover minutes still needs one more sitting.</caption>
 <thead>
 <tr class="border-b border-outline-variant/40">
 <th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">Speed</th>
-<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">Listening time</th>
-<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">30 min/day</th>
-<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">60 min/day</th>
-<th class="py-3 text-label-md font-label-md text-on-surface-variant" scope="col">120 min/day</th>
+<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">Result</th>
+<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">30m</th>
+<th class="py-3 pr-3 text-label-md font-label-md text-on-surface-variant" scope="col">60m</th>
+<th class="py-3 text-label-md font-label-md text-on-surface-variant" scope="col">120m</th>
 </tr>
 </thead>
 <tbody class="divide-y divide-outline-variant/20">
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">1.00x</th>
 <td class="py-3 pr-3">45h 00m</td>
-<td class="py-3 pr-3">90 days</td>
-<td class="py-3 pr-3">45 days</td>
-<td class="py-3">22 days + 60 min</td>
+<td class="py-3 pr-3">90 sittings</td>
+<td class="py-3 pr-3">45 sittings</td>
+<td class="py-3">22 sittings, then 60 min</td>
 </tr>
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">1.25x</th>
 <td class="py-3 pr-3">36h 00m</td>
-<td class="py-3 pr-3">72 days</td>
-<td class="py-3 pr-3">36 days</td>
-<td class="py-3">18 days</td>
+<td class="py-3 pr-3">72 sittings</td>
+<td class="py-3 pr-3">36 sittings</td>
+<td class="py-3">18 sittings</td>
 </tr>
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">1.50x</th>
 <td class="py-3 pr-3">30h 00m</td>
-<td class="py-3 pr-3">60 days</td>
-<td class="py-3 pr-3">30 days</td>
-<td class="py-3">15 days</td>
+<td class="py-3 pr-3">60 sittings</td>
+<td class="py-3 pr-3">30 sittings</td>
+<td class="py-3">15 sittings</td>
 </tr>
 <tr>
 <th class="py-3 pr-3 font-semibold" scope="row">2.00x</th>
 <td class="py-3 pr-3">22h 30m</td>
-<td class="py-3 pr-3">45 days</td>
-<td class="py-3 pr-3">22 days + 30 min</td>
-<td class="py-3">11 days + 30 min</td>
+<td class="py-3 pr-3">45 sittings</td>
+<td class="py-3 pr-3">22 sittings, then 30 min</td>
+<td class="py-3">11 sittings, then 30 min</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p class="text-body-md font-body-md text-on-surface-variant">Moving a 45-hour book from 1.00x to 1.50x at two hours a day changes 22 days plus an hour into 15 exact days. That is the sort of change a deadline can use. Moving the same book onto a 30-minute slot, even at 1.50x, puts it back on a 60-day line. The slot chooses the season more than a single step of speed does. A one-day attempt is a different shape of problem. For a 7-hour book, that shape is worked as commute slots and sittings on <a class="text-primary underline" href="/7-hours-in-1-5x-speed">7 hours at 1.5x</a>, not as a 90-day grid.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">Moving a 45-hour book from 1.00x to 1.50x at 120m each day changes 22 sittings plus an hour into 15 exact sittings. That is the sort of change a deadline can use. Moving the same book onto a 30m block, even at 1.50x, puts it back on a 60-sitting line. This audiobook listening plan is the grid, not a one-day guess. A one-day attempt is a different shape of problem. For a 7-hour book, that shape is worked as commute slots and sittings on <a class="text-primary underline" href="/7-hours-in-1-5x-speed">7 hours at 1.5x speed</a>, not as a 90-sitting grid. Keep the audiobook listening plan on the grid when the book is this long.</p>
+</section>
 
-<h2 class="text-headline-sm font-headline-sm text-on-surface">Missed days and the last sitting</h2>
-<p class="text-body-md font-body-md text-on-surface-variant">A listening day here is a completed slot, not a calendar date. Ten sittings with two days off each week take two weeks. A week of travel moves the same ten sittings by seven dates. Add those gaps after you pick a row. The tables do not know your calendar.</p>
-<p class="text-body-md font-body-md text-on-surface-variant">Leftover minutes are still a sitting. “8 days + 20 minutes” means a ninth, shorter session. Scheduling only eight slots leaves 20 minutes unfinished. Rewinds and pauses are not in the division. This page counts one pass through the length you typed.</p>
-<p class="text-body-md font-body-md text-on-surface-variant">Speed is not a comprehension plan. These rows get you to a date estimate. They do not say you will remember a 45-hour book at 2.00x because the table has a number for it. What a few open studies measured, and what they did not measure, is on <a class="text-primary underline" href="/speed-and-comprehension">Speed and comprehension</a>. What Audible, Libby, Apple Books on Mac, Spotify, and Storytel actually publish about their speed controls is on the <a class="text-primary underline" href="/playback-speed-guide">playback speed guide</a>, checked 2026-12-16.</p>
-<p class="text-body-md font-body-md text-on-surface-variant">If your book is not one of these three lengths, divide it the same way in the <a class="text-primary underline" href="/#calculator">calculator</a> and then divide the listening time by your slot. A single listed hour, which is too small for this grid, is the subject of <a class="text-primary underline" href="/1-25x-speed-of-1-hour">1 hour at 1.25x</a>. Hours on this site are whole numbers from 0 to 200, and minutes are whole numbers from 0 to 59.</p>
+<section class="mt-14 bg-surface-container-low rounded-xl p-6">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Missed days, the last sitting, and what a listening plan is not</h2>
+<p class="text-body-md font-body-md text-on-surface-variant mt-3">A sitting here is a completed slot, not a calendar date. Ten sittings with two days off each week take two weeks. A week of travel moves the same ten sittings by seven dates. Add those gaps after you pick a row. The tables do not know your calendar.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-3">Leftover minutes are still a sitting. “8 sittings, then 20 minutes” means a ninth, shorter session. Scheduling only eight slots leaves 20 minutes unfinished. Rewinds and pauses are not in the division. This page counts one pass through the length you typed.</p>
+<ul class="mt-4 space-y-2 text-body-md font-body-md text-on-surface-variant list-disc list-inside">
+<li>Pick the slot before you pick the multiplier.</li>
+<li>Divide the play time by that slot, and keep the remainder as its own sitting.</li>
+<li>Add skipped dates after the sitting count, not inside it.</li>
+<li>Do not treat the row as a memory score. Speed is not a comprehension plan.</li>
+</ul>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">These rows get you to a date estimate. They do not say you will remember a 45-hour book at 2.00x because the table has a number for it. What a few open studies measured, and what they did not measure, is on <a class="text-primary underline" href="/speed-and-comprehension">playback speed and comprehension</a>. What Audible, Libby, Apple Books on Mac, Spotify, and Storytel actually publish about their controls is on <a class="text-primary underline" href="/playback-speed-guide">audiobook playback speed</a>, checked 2026-12-16.</p>
+<p class="text-body-md font-body-md text-on-surface-variant mt-4">If your book is not one of these three lengths, divide it the same way in the <a class="text-primary underline" href="/#calculator">calculator</a> and then divide the play time by your slot. A single listed hour, which is too small for this grid, is the subject of <a class="text-primary underline" href="/1-25x-speed-of-1-hour">1 hour at 1.25x speed</a>. Hours on this site are whole numbers from 0 to 200, and minutes are whole numbers from 0 to 59. Come back to the audiobook listening plan when the question is how many sittings, not how many minutes one chapter becomes.</p>
+</section>
 </article>
 </main>
 <footer class="bg-surface-container-low border-t border-outline-variant/30">
@@ -222,11 +242,11 @@
 <a class="text-on-surface font-semibold" href="/privacy">Privacy</a>
 <a class="text-on-surface font-semibold" href="/about">About</a>
 <a class="text-on-surface font-semibold" href="/contact">Contact</a>
-<a class="text-on-surface font-semibold" href="/1-25x-speed-of-1-hour">1 Hour at 1.25x</a>
-<a class="text-on-surface font-semibold" href="/7-hours-in-1-5x-speed">7 Hours at 1.5x</a>
-<a class="text-on-surface font-semibold" href="/playback-speed-guide">Playback Speed Guide</a>
-<a class="text-on-surface font-semibold" href="/audiobook-listening-plan">Listening Plan</a>
-<a class="text-on-surface font-semibold" href="/speed-and-comprehension">Speed and Comprehension</a>
+<a class="text-on-surface font-semibold" href="/1-25x-speed-of-1-hour">1 hour at 1.25x speed</a>
+<a class="text-on-surface font-semibold" href="/7-hours-in-1-5x-speed">7 hours at 1.5x speed</a>
+<a class="text-on-surface font-semibold" href="/playback-speed-guide">audiobook playback speed</a>
+<a class="text-on-surface font-semibold" href="/audiobook-listening-plan">audiobook listening plan</a>
+<a class="text-on-surface font-semibold" href="/speed-and-comprehension">playback speed and comprehension</a>
 <a class="text-on-surface font-semibold" href="/terms">Terms</a>
 </nav>
 </div>
